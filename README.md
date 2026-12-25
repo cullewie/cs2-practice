@@ -20,4 +20,4 @@ bot_kick; mp_warmup_end; sv_cheats 1; mp_limitteams 0; mp_autoteambalance 0; mp_
 - Para 60000, buytime sınırsız, her yerden satın alma açık
 - Freezetime yok, round süresi 60 dk, ölünce anında respawn
 - Sonsuz mermi, mermi izleri (`sv_showimpacts`) ve grenade yörüngesi açık
-- Her grenade türünden 4 adet taşınabilir
+- Toplam 4 grenade taşınabilir
