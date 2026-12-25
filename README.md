@@ -2,6 +2,8 @@
 
 CS2'de tek başına smoke, flash ve molotov çalışmak için konsol komutu.
 
+<p align="center"><img src="img/practice.webp" width="840" alt="Oyun içi görünüm: solda elde grenade ve nişan noktasının yakın planı, sağda grenade'in yolu ve düştüğü yer, altta ALT, Sağ CTRL ve F1 tuşları"></p>
+
 ## Kullanım
 
 Botlu veya özel bir maç aç, konsolu aç (`~`) ve bu satırı yapıştır:
